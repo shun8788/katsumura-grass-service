@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shun8788.github.io/katsumura-grass-service/sitemap.xml
